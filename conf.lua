@@ -8,7 +8,7 @@ c.features = {}
 c.advanced = {}
 
 -- Paths
-c.paths.yabai                         = '/usr/local/bin/yabai'
+c.paths.yabai                         = '/opt/homebrew/bin/yabai'
 
 -- Appearance
 c.appearance.color                    = { white = 0.90 }    -- Indicator background color, e.g., {red = 0.5, blue = 0 }
@@ -28,7 +28,7 @@ c.appearance.offset.y                 = 2                   -- Distance from top
 c.appearance.offset.x                 = 4                   -- Distance away from the edge of the window to render indicators
 
 c.appearance.shouldFade               = true                -- Enable/disable fade animations
-c.appearance.fadeDuration             = 0.2                 -- Duration of fade animations (seconds) 
+c.appearance.fadeDuration             = 0.2                 -- Duration of fade animations (seconds)
 
 -- Features
 c.features.clickToFocus               = true                -- Click indicator to focus window. Mouse clicks are tracked when enabled
